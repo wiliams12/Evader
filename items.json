@@ -1,0 +1,74 @@
+{
+  "money": [
+    { "name": "2x money", "price": 15, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 60, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 250, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 1000, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 4500, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 14000, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 40000, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 120000, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 500000, "multiplier_name": "money_multiplier", "multiplier": 2 },
+    { "name": "2x money", "price": 1000000, "multiplier_name": "money_multiplier", "multiplier": 2 }
+    ],
+  "score": [
+    { "name": "2x score", "price": 10, "multiplier_name": "score_multiplier", "multiplier": 2 },
+    { "name": "1.5x score", "price": 40, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 200, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 900, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 4000, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 18000, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 32000, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "1.5x score", "price": 100000, "multiplier_name": "score_multiplier", "multiplier": 1.5 },
+    { "name": "2x score", "price": 3000000, "multiplier_name": "score_multiplier", "multiplier": 2 },
+    { "name": "3x score", "price": 18000000, "multiplier_name": "score_multiplier", "multiplier": 3 }
+    ],
+  "player": [
+    { "name": "2x speed", "price": 5, "multiplier_name": "player_speed", "multiplier": 2 },
+    { "name": "2x speed", "price": 25, "multiplier_name": "player_speed", "multiplier": 2 },
+    { "name": "smaller character", "price": 100, "multiplier_name": "size", "multiplier": [80, 90] },
+    { "name": "smaller character", "price": 500, "multiplier_name": "size", "multiplier": [70, 80] },
+    { "name": "2x speed", "price": 2000, "multiplier_name": "player_speed", "multiplier": 2 },
+    { "name": "smaller character", "price": 8500, "multiplier_name": "size", "multiplier": [62, 75] },
+    { "name": "2x speed", "price": 35000, "multiplier_name": "player_speed", "multiplier": 2 },
+    { "name": "2x speed", "price": 120000, "multiplier_name": "player_speed", "multiplier": 2 },
+    { "name": "smaller character", "price": 500000, "multiplier_name": "size", "multiplier": [55, 75] },
+    { "name": "smaller character", "price": 1000000, "multiplier_name": "size", "multiplier": [40, 70] }
+    ],
+  "obstacle_rate": [
+    { "name": "slower obstacle waves", "price": 5, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 30, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 140, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 600, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 2500, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 10000, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 40000, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 125000, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 520000, "multiplier_name": "spawn_rate", "multiplier": 1.2 },
+    { "name": "slower obstacle waves", "price": 820000, "multiplier_name": "spawn_rate", "multiplier": 1.2 }
+  ],
+  "obstacle_stats": [
+    { "name": "slower obstacles", "price": 15, "multiplier_name": "obstacle_speed", "multiplier": 0.75 },
+    { "name": "reduced obstacle density", "price": 80, "multiplier_name": "spawn_amount", "multiplier": 0.8 },
+    { "name": "reduced obstacle density", "price": 300, "multiplier_name": "spawn_amount", "multiplier": 0.8 },
+    { "name": "slower obstacles", "price": 1200, "multiplier_name": "obstacle_speed", "multiplier": 0.75 },
+    { "name": "reduced obstacle density", "price": 6000, "multiplier_name": "spawn_amount", "multiplier": 0.8 },
+    { "name": "reduced obstacle density", "price": 25000, "multiplier_name": "spawn_amount", "multiplier": 0.8 },
+    { "name": "slower obstacles", "price": 120000, "multiplier_name": "obstacle_speed", "multiplier": 0.75 },
+    { "name": "reduced obstacle density", "price": 600000, "multiplier_name": "spawn_amount", "multiplier": 0.8 },
+    { "name": "slower obstacles", "price": 1200000, "multiplier_name": "obstacle_speed", "multiplier": 0.75 },
+    { "name": "reduced obstacle density", "price": 3000000, "multiplier_name": "spawn_amount", "multiplier": 0.5 }
+  ],
+  "textures": [
+    { "name": "ground texture", "price": 10, "file_path": "", "texture_type": "ground" }, 
+    { "name": "player texture", "price": 30, "file_path": "textures/player.png", "texture_type": "player" },
+    { "name": "rock", "price": 100, "file_path": "textures/side_A_1.png", "texture_type": "side_A" },
+    { "name": "ruin", "price": 250, "file_path": "textures/side_B_1.png", "texture_type": "side_B" },
+    { "name": "music", "price": 750, "file_path": "sounds/6322177804206080.wav", "texture_type": "soundtrack" },
+    { "name": "obstacle texture", "price": 2000, "file_path": "textures/obstacle.png", "texture_type": "obstacles" },
+    { "name": "better ground", "price": 6000, "file_path": "textures/ground.png", "texture_type": "ground" },
+    { "name": "tree", "price": 20000, "file_path": "textures/side_A_2.png", "texture_type": "side_A" },
+    { "name": "house", "price": 100000, "file_path": "textures/side_B_2.png", "texture_type": "side_B" },
+    { "name": "nothing", "price": 10000000, "texture_type": "end"}
+  ]
+}

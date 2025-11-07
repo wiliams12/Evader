@@ -1,0 +1,18 @@
+- Make a factory or a builder or something for obstacles (Refactor!!!!)
+- Make specific pygame imports for repetetive stuff (pygame.Rect, pygame.draw, keys)
+- seperate larger classes into seperate files
+get rid of repetetive long subscriptions into objects
+- search for every #TODO and do it
+
+- šoupnout pixel art něco na strany
+- pixel art obstcles and player (maybe try sprites for more dynamics ?)
+- hudbu a sound effects přidat
+
+- add cheat code names !!!!! (E.G. mulitpliers - easter eggs!!!)
+- show controls !!! (arrows and shift)
+
+- custom window icon !!!!
+
+- make credits 
+
+- money multiplier that increases with the difficulty of the level
